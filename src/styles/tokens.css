@@ -1,0 +1,31 @@
+:root {
+  --ivory: #FAF7F0;
+  --cream: #F5F0E7;
+  --gold: #C5A46D;
+  --gold-deep: #8A6A2F;
+  --burgundy: #641E2B;
+  --burgundy-dark: #3A1219;
+  --charcoal: #292522;
+  --text-soft: #4A443E;
+  --line: #D9CDB6;
+  --font-head: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --h1: clamp(44px, 7vw, 88px);
+  --h2: clamp(34px, 4.4vw, 52px);
+  --body: 17px;
+  --section-y: 112px;
+  --section-x: 80px;
+  --maxw: 1360px;
+}
+
+@media (max-width: 860px) {
+  :root {
+    --section-y: 72px;
+    --section-x: 24px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}

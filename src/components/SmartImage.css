@@ -1,0 +1,66 @@
+.smart-image {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--burgundy);
+}
+
+.smart-image--gold {
+  background-color: #775c39;
+}
+
+.smart-image--burgundy-dark {
+  background-color: var(--burgundy-dark);
+}
+
+.smart-image__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.smart-image__placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px 24px;
+}
+
+.smart-image__placeholder--burgundy {
+  background-color: var(--burgundy);
+}
+
+.smart-image__placeholder--burgundy-dark {
+  background-color: var(--burgundy-dark);
+}
+
+.smart-image__placeholder--gold {
+  background-color: #775c39;
+}
+
+.smart-image__slot-label {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(250, 247, 240, 0.88);
+}
+
+.smart-image__caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28px 22px 16px;
+  background: linear-gradient(0deg, rgba(41, 37, 34, 0.72), rgba(41, 37, 34, 0));
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ivory);
+  pointer-events: none;
+}
