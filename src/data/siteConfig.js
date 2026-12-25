@@ -10,7 +10,7 @@ export const site = {
   tamilName: 'தேவா மஹால்',
   city: 'Jayankondam, Ariyalur District',
   phone: '+91 98425 76555',
-  email: '[EMAIL ADDRESS]',
+  email: 'ks.deva72@gmail.com',
   address: 'Jayankondam, Ariyalur District, Tamil Nadu',
   whatsapp: '919842576555', // digits only, e.g. 91XXXXXXXXXX
   whatsappMessage:
