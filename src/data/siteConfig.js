@@ -1,3 +1,10 @@
+import heroDesktopWebp from '../assets/deva-mahal-hero.webp';
+import heroDesktopJpg from '../assets/deva-mahal-hero.jpg';
+import mahalImg from '../assets/mahal.webp';
+import weddingHallImg from '../assets/wedding-hall.webp';
+import diningHallImg from '../assets/dining-hall.webp';
+import founderImg from '../assets/founder.webp';
+
 export const site = {
   name: 'Deva Mahal A/C',
   tamilName: 'தேவா மஹால்',
@@ -32,30 +39,14 @@ export function getDisplayValue(value, fallback) {
   return value && value.trim() ? value.trim() : fallback;
 }
 
-// Dynamically resolves images present in src/assets so missing optional photos
-// fall back gracefully to styled placeholders with zero build or 404 errors.
-const assetModules = import.meta.glob('../assets/*.{jpg,jpeg,png,webp}', {
-  eager: true,
-  import: 'default',
-});
-
-export function getAsset(...candidates) {
-  for (const name of candidates) {
-    const match = assetModules[`../assets/${name}`];
-    if (match) return match;
-  }
-  return null;
-}
-
+// Explicit static imports ensure Vite bundles only images actually used by the site.
 export const media = {
-  heroDesktopWebp: getAsset('deva-mahal-hero.webp'),
-  heroDesktopJpg: getAsset('deva-mahal-hero.jpg'),
-  heroMobileWebp: getAsset('deva-mahal-hero-mobile.webp'),
-  heroMobileJpg: getAsset('deva-mahal-hero-mobile.jpg'),
-  mahal: getAsset('mahal.webp', 'mahal.jpg', 'mahal.jpeg', 'mahal.png'),
-  weddingHall: getAsset('wedding-hall.webp', 'wedding-hall.jpg', 'wedding-hall.jpeg', 'wedding-hall.png'),
-  diningHall: getAsset('dining-hall.webp', 'dining-hall.jpg', 'dining-hall.jpeg', 'dining-hall.png'),
-  founder: getAsset('founder.webp', 'founder.jpg', 'founder.png'),
+  heroDesktopWebp,
+  heroDesktopJpg,
+  mahal: mahalImg,
+  weddingHall: weddingHallImg,
+  diningHall: diningHallImg,
+  founder: founderImg,
 };
 
 export const navLinks = [
