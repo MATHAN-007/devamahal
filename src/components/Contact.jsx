@@ -32,10 +32,7 @@ export default function Contact() {
   const [submitting, setSubmitting] = useState(false);
   const [statusMessage, setStatusMessage] = useState('');
 
-  const addressDisplay = `${getDisplayValue(site.address, '[FULL ADDRESS]')}, ${getDisplayValue(
-    site.city,
-    '[CITY, STATE]'
-  )}`;
+  const addressDisplay = getDisplayValue(site.address, '[FULL ADDRESS]');
   const phoneDisplay = getDisplayValue(site.phone, '[PHONE NUMBER]');
   const emailDisplay = getDisplayValue(site.email, '[EMAIL ADDRESS]');
 
@@ -162,7 +159,15 @@ export default function Contact() {
           <dl className="contact__details">
             <div className="contact__detail">
               <dt>Address</dt>
-              <dd>{addressDisplay}</dd>
+              <dd>
+                {site.mapUrl ? (
+                  <a href={site.mapUrl} target="_blank" rel="noopener noreferrer">
+                    {addressDisplay}
+                  </a>
+                ) : (
+                  addressDisplay
+                )}
+              </dd>
             </div>
             <div className="contact__detail">
               <dt>Phone</dt>
@@ -201,6 +206,16 @@ export default function Contact() {
               </div>
             )}
           </div>
+          {site.mapUrl && (
+            <a
+              href={site.mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="contact__map-link"
+            >
+              Open in Google Maps &rarr;
+            </a>
+          )}
         </div>
 
         <form className="contact__form" onSubmit={handleSubmit} noValidate>

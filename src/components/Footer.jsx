@@ -1,5 +1,5 @@
 import { Facebook, Instagram, Youtube } from 'lucide-react';
-import { getDisplayValue, isPlaceholder, site } from '../data/siteConfig';
+import { getDisplayValue, isPlaceholder, media, site } from '../data/siteConfig';
 import './Footer.css';
 
 const quickLinks = [
@@ -41,6 +41,24 @@ export default function Footer() {
               A graceful venue for weddings and family celebrations in{' '}
               {cityDisplay}.
             </p>
+
+            {media.founder && (
+              <div className="footer__founder">
+                <img
+                  src={media.founder}
+                  alt={`Founder of ${site.name}`}
+                  width="76"
+                  height="76"
+                  loading="lazy"
+                  decoding="async"
+                  className="footer__founder-img"
+                />
+                <div className="footer__founder-meta">
+                  <span className="footer__founder-role">Founder</span>
+                  <p className="footer__founder-tagline">&ldquo;Smile Always&rdquo;</p>
+                </div>
+              </div>
+            )}
           </div>
 
           <div>
@@ -90,7 +108,20 @@ export default function Footer() {
                   emailDisplay
                 )}
               </li>
-              <li>{addressDisplay}</li>
+              <li>
+                {site.mapUrl ? (
+                  <a
+                    href={site.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="footer__link"
+                  >
+                    {addressDisplay}
+                  </a>
+                ) : (
+                  addressDisplay
+                )}
+              </li>
             </ul>
 
             <ul className="footer__socials" aria-label="Social media">

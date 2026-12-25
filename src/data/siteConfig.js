@@ -1,14 +1,16 @@
 export const site = {
   name: 'Deva Mahal A/C',
   tamilName: 'தேவா மஹால்',
-  city: '[CITY, STATE]',
-  phone: '[PHONE NUMBER]',
+  city: 'Jayankondam, Ariyalur District',
+  phone: '+91 98425 76555',
   email: '[EMAIL ADDRESS]',
-  address: '[FULL ADDRESS]',
+  address: 'Jayankondam, Ariyalur District, Tamil Nadu',
   whatsapp: '919842576555', // digits only, e.g. 91XXXXXXXXXX
   whatsappMessage:
     'Hello Deva Mahal A/C, I would like to enquire about booking your venue for an upcoming celebration. Please share availability and details.',
-  mapEmbedUrl: '', // Google Maps embed URL
+  mapUrl: 'https://share.google/MwjbLm9eQx5mhRSmL',
+  mapEmbedUrl:
+    'https://maps.google.com/maps?q=Deva%20Mahal%20Jayankondam%20Ariyalur&t=&z=15&ie=UTF8&iwloc=&output=embed',
   social: {
     instagram: '',
     facebook: '',
@@ -53,6 +55,7 @@ export const media = {
   mahal: getAsset('mahal.webp', 'mahal.jpg', 'mahal.jpeg', 'mahal.png'),
   weddingHall: getAsset('wedding-hall.webp', 'wedding-hall.jpg', 'wedding-hall.jpeg', 'wedding-hall.png'),
   diningHall: getAsset('dining-hall.webp', 'dining-hall.jpg', 'dining-hall.jpeg', 'dining-hall.png'),
+  founder: getAsset('founder.webp', 'founder.jpg', 'founder.png'),
 };
 
 export const navLinks = [
