@@ -7,7 +7,9 @@ import founderImg from '../assets/founder.webp';
 
 export const site = {
   name: 'Deva Mahal A/C',
+  fullName: 'Deva Thirumana Mahal A/C',
   tamilName: 'தேவா மஹால்',
+  url: 'https://devathirumanamahal.site',
   city: 'Jayankondam, Ariyalur District',
   phone: '+91 98425 76555',
   email: 'ks.deva72@gmail.com',

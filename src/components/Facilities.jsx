@@ -7,7 +7,7 @@ const primarySpaces = [
   {
     src: media.weddingHall,
     label: 'Wedding Hall',
-    alt: 'Grand wedding hall at Deva Mahal A/C',
+    alt: 'Grand A/C wedding hall at Deva Thirumana Mahal A/C, Jayankondam',
     tone: 'burgundy',
     title: 'Grand Wedding Hall',
     description: 'A stately hall for ceremonies and gatherings.',
@@ -17,7 +17,7 @@ const primarySpaces = [
   {
     src: media.diningHall,
     label: 'Dining Hall',
-    alt: 'Spacious dining hall at Deva Mahal A/C',
+    alt: 'Spacious dining hall at Deva Mahal A/C, Ariyalur District',
     tone: 'gold',
     title: 'Spacious Dining Hall',
     description: 'Comfortable dining for family and guests.',

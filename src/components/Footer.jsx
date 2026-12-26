@@ -38,8 +38,8 @@ export default function Footer() {
               {site.tamilName}
             </p>
             <p className="footer__desc">
-              A graceful venue for weddings and family celebrations in{' '}
-              {cityDisplay}.
+              {site.fullName} — a graceful marriage hall in {cityDisplay} for
+              weddings, receptions and family celebrations.
             </p>
 
             {media.founder && (
@@ -155,7 +155,7 @@ export default function Footer() {
 
         <div className="footer__bottom">
           <p className="footer__copy">
-            &copy; 2026 {site.name}. All rights reserved.
+            &copy; 2026 {site.fullName} ({site.name}). All rights reserved.
           </p>
           <p className="footer__legal">
             <a href="#contact" className="footer__legal-link">

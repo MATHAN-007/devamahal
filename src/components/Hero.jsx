@@ -203,8 +203,8 @@ export default function Hero() {
       <div className="hero__box">
         <h1>Where Beautiful Beginnings Become Timeless Memories.</h1>
         <p>
-          A graceful venue for weddings and celebrations, where every ritual,
-          reunion and toast is hosted with care.
+          Deva Thirumana Mahal A/C in Jayankondam, Ariyalur — a graceful wedding
+          venue where every ritual, reunion and celebration is hosted with care.
         </p>
         <div className="hero__actions">
           <a className="hero__btn hero__btn--gold" href="#facilities">

@@ -21,7 +21,7 @@ export default function About() {
         <div className="about__media">
           <SmartImage
             src={media.mahal}
-            alt="Deva Mahal A/C wedding venue exterior"
+            alt="Deva Thirumana Mahal A/C (Deva Mahal) marriage hall exterior in Jayankondam, Ariyalur District"
             label="Deva Mahal"
             tone="burgundy"
             aspectRatio="3 / 4"
@@ -36,10 +36,10 @@ export default function About() {
             A Perfect Setting for Your Special Day
           </h2>
           <p className="about__text">
-            {site.name} welcomes families with warm hospitality, graceful spaces
-            and an atmosphere made for ceremony. From the first ritual to the
-            last farewell, our team looks after the details so you can enjoy
-            every moment.
+            {site.fullName} (also known as {site.name}) in {site.city} welcomes
+            families with warm hospitality, graceful spaces and an atmosphere
+            made for ceremony. From the first ritual to the last farewell, our
+            team looks after the details so you can enjoy every moment.
           </p>
 
           <ul className="about__highlights">
